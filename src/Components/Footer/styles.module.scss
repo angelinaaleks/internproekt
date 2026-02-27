@@ -1,0 +1,31 @@
+.footer {
+    background: linear-gradient(to bottom, #FB8627, #F5BEF6);
+    height: 248px;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 0 40px;
+    position: relative;
+
+    @media(max-width: 700px) {
+        height: 431px;
+        flex-direction: column;
+        align-content: center;
+        gap: 10px;
+    }
+
+    svg {
+        position: absolute;
+        left: 40px;
+
+        @media(max-width: 700px) {
+            position: relative;
+            left: auto;
+        }
+    }
+
+    h2 {
+        text-align: center;
+    }
+}

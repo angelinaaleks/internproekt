@@ -1,0 +1,39 @@
+.content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin-bottom: 150px;
+    padding: 179px 40px 20px 40px;
+
+    @media(max-width: 900px) {
+        padding: 179px 20px 10px 20px;
+    }
+
+    @media(max-width: 320px) {
+        padding: 0;
+        padding-top: 123px;
+    }
+
+    .main {
+
+        h1 {
+            margin-bottom: 40px;
+        }
+
+        .news {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 0;
+
+            @media(max-width: 900px) {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            @media(max-width: 560px) {
+                grid-template-columns: repeat(1, 1fr);
+                gap: 48px;
+            }
+        }
+    }
+}

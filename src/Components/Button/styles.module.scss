@@ -1,0 +1,36 @@
+button {
+    padding: 12px 20px;
+    border-radius: 40px;
+    cursor: pointer;
+    color: #000;
+    background: transparent;
+    border: none;
+    position: relative;
+    transition: all 0.5s ease;
+    size: 16px;
+
+    &.whiteColor {
+        color: #fff
+    }
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        border-radius: 40px;
+        padding: 1px;
+        background: linear-gradient(to bottom, #FB8627, #F5BEF6);
+        -webkit-mask: 
+           linear-gradient(#fff 0 0) content-box, 
+           linear-gradient(#fff 0 0);
+        mask-composite: exclude;
+        
+    }
+
+    &:hover {
+        background: linear-gradient(to bottom, #FB8627, #F5BEF6);
+    }
+}

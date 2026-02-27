@@ -1,0 +1,101 @@
+.popUp {
+    background-color: #fff;
+    // height: 460px;
+    width: 520px;
+    border-radius: 20px;
+
+    @media(max-width:500px) {
+        width: 100%;
+        border-radius: 0;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+    .popUpContent {
+        padding: 40px;
+
+        h2 {
+            display: flex;
+            justify-content: space-between;
+            margin: 0 0 40px 0;
+            color: #000;
+            img {
+                cursor: pointer;
+            }
+        }
+
+        h4 {
+            color: #000;
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+
+            .data {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+                input {
+                    padding: 15px;
+                    border-radius: 10px;
+                    border: 1px solid #000;
+                    font-size: 16px;
+                }
+            }
+
+            .chek {
+                margin: 15px 0 30px 0;
+                display: flex;
+                gap: 10px;
+                
+                input {
+                    display: inline-grid;
+                    width: 18px;
+                    aspect-ratio: 1;
+                    appearance: none;
+                }
+
+                input::before {
+                content: '';
+                background: border-box linear-gradient(to bottom, #FB8627, #F5BEF6);
+                border: 1px solid #0000;
+                mask:
+                    conic-gradient(#000 0 0) 50%/var(--s,0% 0%) content-box no-repeat,
+                    conic-gradient(#000 0 0) padding-box exclude,
+                    conic-gradient(#000 0 0);
+                }
+
+                input:checked::before {
+                    --s: 100% 100%;
+                }
+
+                input:checked::after {
+                    after {
+                        content: '✓';
+                        position: absolute;
+                        top: 50%;
+                        left: 50%;
+                        transform: translate(-50%, -60%) rotate(45deg);
+                        width: 5px;
+                        height: 10px;
+                        border: solid white;
+                        border-width: 0 2px 2px 0;
+                    }
+                }
+                // input:focus {
+                // box-shadow: 0 0 .3em .2em lightblue;
+                // }
+            }
+            .ColorP {
+                color: red;
+                font-size: 12px;
+                font-style: italic;
+            }
+        }
+    }
+}

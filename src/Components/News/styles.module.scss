@@ -1,0 +1,22 @@
+.news {
+    color: #fff;
+    cursor: pointer;
+
+    .newsOne {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        h2 {
+            padding-bottom: 10px;
+        }
+
+        .opacityText {
+            opacity: 50%;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 3; 
+            -webkit-box-orient: vertical;
+        }
+    }
+}
